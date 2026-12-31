@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codveda | Interactive Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Developed by Gimbert Ludovice | Codveda Front-End Internship (Level 1 - Task 2) -->
+
+  <main class="page">
+    <section class="card">
+      <header class="card-header">
+        <div class="brand">Cod<span>veda</span></div>
+        <h1>Create Account</h1>
+        <p>Join our platform with a quick, validated sign-up form.</p>
+      </header>
+
+      <form id="signupForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Juan Dela Cruz" autocomplete="name" />
+          <span class="error" id="fullNameError"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="juan@example.com" autocomplete="email" />
+          <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="09123456789" autocomplete="tel" />
+          <span class="error" id="phoneError"></span>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="Min. 8 characters" />
+            <button type="button" class="toggle-pw" id="togglePw" aria-label="Show password">Show</button>
+          </div>
+          <div class="meter">
+            <div class="meter-fill" id="meterFill"></div>
+          </div>
+          <small class="meter-label" id="meterLabel">Password strength: —</small>
+          <span class="error" id="passwordError"></span>
+        </div>
+
+        <button type="submit" class="btn-primary">Create Account</button>
+      </form>
+
+      <div class="confirmation" id="confirmation" hidden>
+        <div class="check-icon">✓</div>
+        <h2>Account Created!</h2>
+        <p id="confirmText">Your registration has been successfully submitted.</p>
+        <button type="button" class="btn-outline" id="newFormBtn">Register Another</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
